@@ -44,3 +44,5 @@ Adesso è la pienezza (è nato) -> [Registrazione non nostra](https://www.youtub
 Gli angeli delle campagne o A Betlemme di Giudea (cambia solo il testo delle strofe)
 
 [Registrazione coro Villanova per Gli angeli delle campagne](https://www.youtube.com/watch?v=bygTTktY_r0)
+
+[Video coreografia](./assets/coreografia-natale-2026.mp4)
